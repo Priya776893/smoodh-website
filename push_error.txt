@@ -1,0 +1,58 @@
+git : remote: 
+error: Trace: 465073
+3efdce8eb949ff200ce3
+cba99191df8c6f2d9da2
+5b6b9904427f7a0119  
+      
+At line:1 char:1
++ git push -u 
+origin main 2>&1 | 
+Out-String | 
+Set-Content 
+"push_error.t ...
++ ~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo  
+            : NotS  
+  pecified: (remo   
+ te: error: ...f    
+7a0119        :    
+String) [], Rem    
+oteException
+    + FullyQualifie 
+   dErrorId : Nati  
+  veCommandError
+ 
+remote: error: See 
+https://gh.io/lfs 
+for more 
+information.        
+remote: error: File 
+node_modules/@next/s
+wc-win32-x64-msvc/ne
+xt-swc.win32-x64-msv
+c.node is 129.47 
+MB; this exceeds 
+GitHub's file size 
+limit of 100.00 MB  
+      
+remote: error: 
+GH001: Large files 
+detected. You may 
+want to try Git 
+Large File Storage 
+- https://git-lfs.gi
+thub.com.        
+To https://github.co
+m/Priya776893/smoodh
+-website.git
+ ! [remote 
+rejected]   main -> 
+main (pre-receive 
+hook declined)
+error: failed to 
+push some refs to 'h
+ttps://github.com/Pr
+iya776893/smoodh-web
+site.git'
+
